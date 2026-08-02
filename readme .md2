@@ -1,0 +1,10 @@
+# EXCEPTION-HANDLING-ATM-Banking-System
+
+This project is a Python ATM banking simulation that demonstrates object-oriented programming and exception handling.
+
+## Features
+- Deposit money
+- Withdraw money
+- Check balance
+- Custom exception for insufficient funds
+- Validation for invalid deposit and withdrawal amounts
